@@ -1,0 +1,8 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: rest-demo
+  jackson:
+    default-property-inclusion: non_null   # omit null fields from JSON responses
