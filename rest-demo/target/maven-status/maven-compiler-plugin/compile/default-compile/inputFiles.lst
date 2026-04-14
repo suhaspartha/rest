@@ -1,9 +1,0 @@
-/Users/suhas/code/demo/rest-demo/src/main/java/com/demo/rest/RestDemoApplication.java
-/Users/suhas/code/demo/rest-demo/src/main/java/com/demo/rest/config/OpenApiConfig.java
-/Users/suhas/code/demo/rest-demo/src/main/java/com/demo/rest/uridesign/controller/ArticleController.java
-/Users/suhas/code/demo/rest-demo/src/main/java/com/demo/rest/uridesign/domain/Article.java
-/Users/suhas/code/demo/rest-demo/src/main/java/com/demo/rest/uridesign/domain/ArticleStatus.java
-/Users/suhas/code/demo/rest-demo/src/main/java/com/demo/rest/uridesign/dto/CreateArticleRequest.java
-/Users/suhas/code/demo/rest-demo/src/main/java/com/demo/rest/uridesign/dto/PatchArticleRequest.java
-/Users/suhas/code/demo/rest-demo/src/main/java/com/demo/rest/uridesign/dto/UpdateArticleRequest.java
-/Users/suhas/code/demo/rest-demo/src/main/java/com/demo/rest/uridesign/service/ArticleService.java

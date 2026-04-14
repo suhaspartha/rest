@@ -1,9 +1,0 @@
-com/demo/rest/uridesign/dto/UpdateArticleRequest.class
-com/demo/rest/uridesign/dto/PatchArticleRequest.class
-com/demo/rest/uridesign/controller/ArticleController.class
-com/demo/rest/config/OpenApiConfig.class
-com/demo/rest/uridesign/dto/CreateArticleRequest.class
-com/demo/rest/RestDemoApplication.class
-com/demo/rest/uridesign/domain/Article.class
-com/demo/rest/uridesign/domain/ArticleStatus.class
-com/demo/rest/uridesign/service/ArticleService.class
